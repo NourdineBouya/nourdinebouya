@@ -1,6 +1,6 @@
 import HeroSection from './components/HeroSection'
 
-import ServiceSlider from './components/ServiceSlider'
+
 import PromoBanner from './components/PromoBanner'
 import AboutMeSection from './components/AboutMe'
 import PortfolioCard from './components/Services'
